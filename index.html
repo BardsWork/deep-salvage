@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deep Salvage</title>
+<meta name="description" content="Pilot a salvage submarine through caves that change every dive. Watch your air, sell what you find, go deeper.">
+<link rel="icon" href="src/screen/icon.svg">
+<link rel="stylesheet" href="src/screen/style.css">
+</head>
+<body>
+<canvas id="sea"></canvas>
+<div id="hud" hidden>
+  <div class="gauges">
+    <div class="gauge" id="airGauge"><span>Air</span><div class="bar"><i id="airBar"></i></div><b id="airText"></b></div>
+    <div class="gauge" id="hullGauge"><span>Hull</span><div class="bar"><i id="hullBar"></i></div><b id="hullText"></b></div>
+    <div class="gauge" id="cargoGauge"><span>Cargo</span><div class="bar"><i id="cargoBar"></i></div><b id="cargoText"></b></div>
+  </div>
+  <div class="depth"><b id="depthText"></b><span id="safeText"></span></div>
+  <div class="tools"><span id="worthText"></span><span id="bankText"></span><span id="ammoText"></span><span id="pingText"></span></div>
+</div>
+<div id="toast" role="status"></div>
+<button id="dockButton" hidden>Shop and refit <kbd>E</kbd></button>
+<div id="touch" hidden>
+  <div id="stick"><i id="knob"></i></div>
+  <button data-press="drop">Drop</button>
+  <button data-press="ping">Sonar</button>
+  <button data-press="fire">Fire</button>
+  <button id="pauseButton" aria-label="Pause">II</button>
+</div>
+<main id="panel"></main>
+<script src="src/rules/random.js"></script>
+<script src="src/rules/upgrades.js"></script>
+<script src="src/rules/cave.js"></script>
+<script src="src/rules/dive.js"></script>
+<script src="src/screen/sound.js"></script>
+<script src="src/screen/draw.js"></script>
+<script src="src/screen/ui.js"></script>
+</body>
+</html>
