@@ -47,3 +47,7 @@ Progress is kept in your browser.
 **`tools/bot.js`**: an automatic player. `node tools/bot.js 8` plays 8 whole games and prints how long they took. Run it after changing prices, air or loot.
 
 **`tools/play.js`**: checks the real page in a hidden, silent Chrome and takes pictures. `node tools/play.js <depths|story|phone|speed> <folder>`.
+
+## License
+
+All rights reserved, free to play, share and stream: see [LICENSE](LICENSE).
